@@ -1,0 +1,6 @@
+## **MINI POINT OF SALE SYSTEM FOR A STORE OR SHOP**
+
+# Login View
+
+
+
